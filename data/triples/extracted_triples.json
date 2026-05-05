@@ -1,0 +1,2389 @@
+{
+  "triples": [
+    [
+      "OpenAI Global",
+      "LLC",
+      "IS_HEADQUARTERED_IN, San Francisco"
+    ],
+    [
+      "OpenAI",
+      "DEVELOPED",
+      "GPT family of large language models"
+    ],
+    [
+      "OpenAI",
+      "DEVELOPED",
+      "DALL-E series of text-to-image models"
+    ],
+    [
+      "OpenAI",
+      "DEVELOPED",
+      "Sora series of text-to-video models"
+    ],
+    [
+      "OpenAI",
+      "RELEASED",
+      "ChatGPT"
+    ],
+    [
+      "ChatGPT",
+      "RELEASE_DATE",
+      "November 2022"
+    ],
+    [
+      "ChatGPT",
+      "CATALYZED",
+      "widespread interest in generative AI"
+    ],
+    [
+      "OpenAI",
+      "IS_A",
+      "American artificial intelligence research organization"
+    ],
+    [
+      "OpenAI",
+      "CONSISTS_OF",
+      "for-profit public benefit corporation"
+    ],
+    [
+      "OpenAI",
+      "CONSISTS_OF",
+      "nonprofit foundation"
+    ],
+    [
+      "OpenAI",
+      "FOUNDED_IN",
+      "2015"
+    ],
+    [
+      "OpenAI",
+      "LOCATED_IN",
+      "Delaware"
+    ],
+    [
+      "OpenAI",
+      "CREATED_SUBSIDIARY",
+      "for-profit subsidiary"
+    ],
+    [
+      "for-profit subsidiary",
+      "CREATED_IN",
+      "2019"
+    ],
+    [
+      "for-profit subsidiary",
+      "CONVERTED_TO",
+      "PBC"
+    ],
+    [
+      "PBC",
+      "OWNED_BY",
+      "nonprofit"
+    ],
+    [
+      "Microsoft",
+      "INVESTED_IN",
+      "OpenAI"
+    ],
+    [
+      "Microsoft",
+      "INVESTMENT_AMOUNT",
+      "$13 billion"
+    ],
+    [
+      "OpenAI",
+      "CONDUCTED_SHARE_SALE",
+      "$6.6 billion"
+    ],
+    [
+      "OpenAI",
+      "VALUED_AT",
+      "$500 billion"
+    ],
+    [
+      "OPENAI",
+      "FACED_LAWSUITS",
+      "2023"
+    ],
+    [
+      "OPENAI",
+      "FACED_LAWSUITS",
+      "2024"
+    ],
+    [
+      "OPENAI",
+      "REMOVED",
+      "SAM ALTMAN"
+    ],
+    [
+      "SAM ALTMAN",
+      "IS_CEO_OF",
+      "OPENAI"
+    ],
+    [
+      "OPENAI",
+      "REINSTATED",
+      "SAM ALTMAN"
+    ],
+    [
+      "OPENAI",
+      "DEPRIORITIZED",
+      "SAFETY_GOALS"
+    ],
+    [
+      "AI SAFETY RESEARCHERS",
+      "LEFT",
+      "OPENAI"
+    ],
+    [
+      "AI SAFETY RESEARCHERS",
+      "CITED",
+      "DEPRIORITIZATION_OF_SAFETY_GOALS"
+    ],
+    [
+      "OPENAI",
+      "HAD",
+      "BOARD_RECONSTRUCTION"
+    ],
+    [
+      "OPENAI",
+      "EMPLOYED",
+      "AI_SAFETY_RESEARCHERS"
+    ],
+    [
+      "OpenAI",
+      "FOUNDED_BY",
+      "Elon Musk"
+    ],
+    [
+      "OpenAI",
+      "FOUNDED_BY",
+      "Sam Altman"
+    ],
+    [
+      "OpenAI",
+      "FOUNDED_BY",
+      "Ilya Sutskever"
+    ],
+    [
+      "OpenAI",
+      "FOUNDED_BY",
+      "Greg Brockman"
+    ],
+    [
+      "OpenAI",
+      "FOUNDED_BY",
+      "Trevor Blackwell"
+    ],
+    [
+      "OpenAI",
+      "FOUNDED_BY",
+      "Vicki Cheung"
+    ],
+    [
+      "OpenAI",
+      "FOUNDED_BY",
+      "Andrej Karpathy"
+    ],
+    [
+      "OpenAI",
+      "FOUNDED_BY",
+      "Durk Kingma"
+    ],
+    [
+      "OpenAI",
+      "FOUNDED_BY",
+      "John Schulman"
+    ],
+    [
+      "OpenAI",
+      "FOUNDED_BY",
+      "Pamela Vagata"
+    ],
+    [
+      "OpenAI",
+      "FOUNDED_BY",
+      "Wojciech Zaremba"
+    ],
+    [
+      "OpenAI",
+      "PLEDGED_CAPITAL",
+      "$1 billion (2015)"
+    ],
+    [
+      "$133.2 million",
+      "RECEIVED_BY",
+      "OpenAI (2021)"
+    ],
+    [
+      "ELON MUSK",
+      "MOTIVATED_BY",
+      "AI SAFETY AND EXISTENTIAL RISK"
+    ],
+    [
+      "OPENAI",
+      "STATED",
+      "HUMAN-LEVEL AI COULD BENEFIT SOCIETY"
+    ],
+    [
+      "OPENAI",
+      "STATED",
+      "HUMAN-LEVEL AI COULD DAMAGE SOCIETY IF BUILT OR USED INCORRECTLY"
+    ],
+    [
+      "OPENAI",
+      "STATED",
+      "AI SHOULD BE AN EXTENSION OF INDIVIDUAL HUMAN WILLS"
+    ],
+    [
+      "OPENAI",
+      "STATED",
+      "AI SHOULD BE BROADLY AND EVENLY DISTRIBUTED"
+    ],
+    [
+      "OPENAI",
+      "STATED",
+      "HARD TO PREDICT WHEN HUMAN-LEVEL AI MIGHT COME WITHIN REACH"
+    ],
+    [
+      "SAM ALTMAN",
+      "EXPECTED",
+      "DECADES-LONG PROJECT"
+    ],
+    [
+      "SAM ALTMAN",
+      "EXPECTED",
+      "PROJECT WILL SURPASS HUMAN INTELLIGENCE"
+    ],
+    [
+      "Google LLC",
+      "IS_A",
+      "American multinational technology corporation"
+    ],
+    [
+      "Google LLC",
+      "FOCUSED_ON",
+      "information technology"
+    ],
+    [
+      "Google LLC",
+      "FOCUSED_ON",
+      "online advertising"
+    ],
+    [
+      "Google LLC",
+      "FOCUSED_ON",
+      "search engine technology"
+    ],
+    [
+      "Google LLC",
+      "FOCUSED_ON",
+      "email"
+    ],
+    [
+      "Google LLC",
+      "FOCUSED_ON",
+      "cloud computing"
+    ],
+    [
+      "Google LLC",
+      "FOCUSED_ON",
+      "software"
+    ],
+    [
+      "Google LLC",
+      "FOCUSED_ON",
+      "quantum computing"
+    ],
+    [
+      "Google LLC",
+      "FOCUSED_ON",
+      "e-commerce"
+    ],
+    [
+      "Google LLC",
+      "FOCUSED_ON",
+      "consumer electronics"
+    ],
+    [
+      "Google LLC",
+      "FOCUSED_ON",
+      "artificial intelligence"
+    ],
+    [
+      "Alphabet Inc.",
+      "IS_PARENT_OF",
+      "Google LLC"
+    ],
+    [
+      "Google",
+      "FOUNDED_BY",
+      "Larry Page"
+    ],
+    [
+      "Google",
+      "FOUNDED_BY",
+      "Sergey Brin"
+    ],
+    [
+      "Google",
+      "OWNERSHIP",
+      "14% of publicly listed shares"
+    ],
+    [
+      "Google",
+      "CONTROL",
+      "56% of stockholder voting power"
+    ],
+    [
+      "Google",
+      "WENT_PUBLIC",
+      "2004"
+    ],
+    [
+      "Google",
+      "REORGANIZED_AS",
+      "Alphabet Inc. in 2015"
+    ],
+    [
+      "Google",
+      "IS_SUBSIDIARY_OF",
+      "Alphabet Inc."
+    ],
+    [
+      "Sundar Pichai",
+      "IS_CEO_OF",
+      "Google in 2015"
+    ],
+    [
+      "Larry Page",
+      "REPLACED_BY",
+      "Sundar Pichai in 2015"
+    ],
+    [
+      "Sundar Pichai",
+      "IS_CEO_OF",
+      "Alphabet in 2019"
+    ],
+    [
+      "Google",
+      "OFFERS",
+      "Google Search"
+    ],
+    [
+      "Google",
+      "OFFERS",
+      "Gmail"
+    ],
+    [
+      "Google",
+      "OFFERS",
+      "Waze"
+    ],
+    [
+      "Google",
+      "OFFERS",
+      "Maps"
+    ],
+    [
+      "Google",
+      "OFFERS",
+      "Earth"
+    ],
+    [
+      "Google",
+      "OFFERS",
+      "Cloud"
+    ],
+    [
+      "Google",
+      "OFFERS",
+      "Chrome"
+    ],
+    [
+      "Google",
+      "OFFERS",
+      "YouTube"
+    ],
+    [
+      "Google",
+      "OFFERS",
+      "Workspace"
+    ],
+    [
+      "Google",
+      "OFFERS",
+      "Android"
+    ],
+    [
+      "Google",
+      "OFFERS",
+      "ChromeOS"
+    ],
+    [
+      "Google",
+      "OFFERS",
+      "Drive"
+    ],
+    [
+      "Google",
+      "OFFERS",
+      "Translate"
+    ],
+    [
+      "Google",
+      "OFFERS",
+      "Photos"
+    ],
+    [
+      "Google",
+      "OFFERS",
+      "Meet"
+    ],
+    [
+      "Google",
+      "OFFERS",
+      "Nest"
+    ],
+    [
+      "Google",
+      "OFFERS",
+      "Pixel"
+    ],
+    [
+      "Google",
+      "OFFERS",
+      "Pixel Watch"
+    ],
+    [
+      "Google",
+      "OFFERS",
+      "Fitbit"
+    ],
+    [
+      "Google",
+      "OFFERS",
+      "YouTube Music"
+    ],
+    [
+      "Google",
+      "OFFERS",
+      "YouTube TV"
+    ],
+    [
+      "Google",
+      "OFFERS",
+      "Google Assistant"
+    ],
+    [
+      "Google",
+      "OFFERS",
+      "Gemini"
+    ],
+    [
+      "Google",
+      "OFFERS",
+      "TensorFlow"
+    ],
+    [
+      "Google",
+      "OFFERS",
+      "TPU"
+    ],
+    [
+      "Google",
+      "OFFERS",
+      "Willow"
+    ],
+    [
+      "Google",
+      "OFFERS",
+      "Google Quantum AI"
+    ],
+    [
+      "Google",
+      "OFFERS",
+      "Waymo"
+    ],
+    [
+      "Google",
+      "OFFERS",
+      "Google DeepMind"
+    ],
+    [
+      "Google",
+      "DISCONTINUED",
+      "Stadia"
+    ],
+    [
+      "Google",
+      "DISCONTINUED",
+      "Glass"
+    ],
+    [
+      "Google",
+      "DISCONTINUED",
+      "Google+"
+    ],
+    [
+      "Google",
+      "DISCONTINUED",
+      "Reader"
+    ],
+    [
+      "Google",
+      "DISCONTINUED",
+      "Play Music"
+    ],
+    [
+      "Google",
+      "DISCONTINUED",
+      "Nexus"
+    ],
+    [
+      "Google",
+      "DISCONTINUED",
+      "Hangouts"
+    ],
+    [
+      "Google",
+      "DISCONTINUED",
+      "Inbox by Gmail"
+    ],
+    [
+      "Google",
+      "IS_LARGEST_PROVIDER_OF",
+      "search engines"
+    ],
+    [
+      "Google",
+      "IS_LARGEST_PROVIDER_OF",
+      "mapping and navigation applications"
+    ],
+    [
+      "Google",
+      "IS_LARGEST_PROVIDER_OF",
+      "email services"
+    ],
+    [
+      "Google",
+      "IS_LARGEST_PROVIDER_OF",
+      "office suites"
+    ],
+    [
+      "Google",
+      "IS_LARGEST_PROVIDER_OF",
+      "online video platforms"
+    ],
+    [
+      "Google",
+      "IS_LARGEST_PROVIDER_OF",
+      "photo and cloud storage"
+    ],
+    [
+      "Google",
+      "IS_LARGEST_PROVIDER_OF",
+      "mobile operating systems"
+    ],
+    [
+      "Google",
+      "IS_LARGEST_PROVIDER_OF",
+      "web browsers"
+    ],
+    [
+      "Google",
+      "IS_LARGEST_PROVIDER_OF",
+      "machine learning frameworks"
+    ],
+    [
+      "Google",
+      "IS_LARGEST_PROVIDER_OF",
+      "AI virtual assistants"
+    ],
+    [
+      "LARRY PAGE",
+      "COFOUNDED",
+      "GOOGLE"
+    ],
+    [
+      "SERGEY BRIN",
+      "COFOUNDED",
+      "GOOGLE"
+    ],
+    [
+      "SCOTT HASSAN",
+      "WAS_LEAD_PROGRAMMER_OF",
+      "GOOGLE"
+    ],
+    [
+      "SCOTT HASSAN",
+      "FOUNDED",
+      "WILLOW GARAGE"
+    ],
+    [
+      "WILLOW GARAGE",
+      "FOUNDED_IN",
+      "2006"
+    ],
+    [
+      "GOOGLE",
+      "FOUNDED_IN",
+      "1996"
+    ],
+    [
+      "LARRY PAGE",
+      "IS_PH.D_STUDENT_AT",
+      "STANFORD UNIVERSITY"
+    ],
+    [
+      "SERGEY BRIN",
+      "IS_PH.D_STUDENT_AT",
+      "STANFORD UNIVERSITY"
+    ],
+    [
+      "Microsoft Corporation",
+      "IS_HEADQUARTERED_IN",
+      "Redmond, Washington"
+    ],
+    [
+      "Microsoft Corporation",
+      "IS_A",
+      "American multinational technology company"
+    ],
+    [
+      "Microsoft Corporation",
+      "BECAME_INFLUENTIAL_IN",
+      "rise of personal computers"
+    ],
+    [
+      "Microsoft Corporation",
+      "OFFERS",
+      "Windows"
+    ],
+    [
+      "Microsoft Corporation",
+      "EXPANDED_INTO",
+      "Internet services"
+    ],
+    [
+      "Microsoft Corporation",
+      "EXPANDED_INTO",
+      "cloud computing"
+    ],
+    [
+      "Microsoft Corporation",
+      "EXPANDED_INTO",
+      "artificial intelligence"
+    ],
+    [
+      "Microsoft Corporation",
+      "EXPANDED_INTO",
+      "video gaming"
+    ],
+    [
+      "Microsoft Corporation",
+      "IS_LARGEST",
+      "software company by revenue"
+    ],
+    [
+      "Microsoft Corporation",
+      "IS_ONE_OF",
+      "most valuable public companies"
+    ],
+    [
+      "MICROSOFT",
+      "FOUNDED_BY",
+      "BILL GATES"
+    ],
+    [
+      "MICROSOFT",
+      "FOUNDED_BY",
+      "PAUL ALLEN"
+    ],
+    [
+      "MICROSOFT",
+      "FOUNDED",
+      "1975"
+    ],
+    [
+      "MICROSOFT",
+      "RELEASED",
+      "9 VERSIONS OF MS-DOS"
+    ],
+    [
+      "MICROSOFT",
+      "RELEASED",
+      "13 VERSIONS OF WINDOWS"
+    ],
+    [
+      "MICROSOFT",
+      "IPO",
+      "1986"
+    ],
+    [
+      "STEVE BALLMER",
+      "IS_CEO_OF",
+      "MICROSOFT"
+    ],
+    [
+      "MICROSOFT",
+      "ACQUIRED",
+      "SKYPE TECHNOLOGIES"
+    ],
+    [
+      "SATYA NADELLA",
+      "IS_CEO_OF",
+      "MICROSOFT"
+    ],
+    [
+      "MICROSOFT",
+      "ACQUIRED",
+      "LINKEDIN"
+    ],
+    [
+      "MICROSOFT",
+      "DOMINANT_IN",
+      "IBM PC\u2013COMPATIBLE OPERATING SYSTEM MARKET"
+    ],
+    [
+      "MICROSOFT",
+      "DOMINANT_IN",
+      "OFFICE SOFTWARE SUITE MARKET"
+    ],
+    [
+      "MICROSOFT",
+      "BEST_KNOWN_PRODUCT",
+      "WINDOWS LINE OF OPERATING SYSTEMS"
+    ],
+    [
+      "MICROSOFT",
+      "BEST_KNOWN_PRODUCT",
+      "MICROSOFT OFFICE"
+    ],
+    [
+      "MICROSOFT",
+      "BEST_KNOWN_PRODUCT",
+      "MICROSOFT 365"
+    ],
+    [
+      "MICROSOFT",
+      "FLAGSHIP_HARDWARE_PRODUCT",
+      "SURFACE LINEUP OF PCS"
+    ],
+    [
+      "MICROSOFT",
+      "FLAGSHIP_HARDWARE_PRODUCT",
+      "XBOX BRAND OF VIDEO GAME CONSOLES"
+    ],
+    [
+      "MICROSOFT",
+      "PROVIDES",
+      "AZURE CLOUD COMPUTING PLATFORM"
+    ],
+    [
+      "MICROSOFT",
+      "PROVIDES",
+      "MICROSOFT SQL SERVER DATABASE SOFTWARE"
+    ],
+    [
+      "MICROSOFT",
+      "PROVIDES",
+      "VISUAL STUDIO"
+    ],
+    [
+      "MICROSOFT",
+      "VALUED_AT",
+      "$1 trillion (April 2019)"
+    ],
+    [
+      "MICROSOFT",
+      "CRITICIZED_FOR",
+      "monopolistic practices"
+    ],
+    [
+      "MICROSOFT",
+      "RECEIVED_CRITICISM_FOR",
+      "problems with ease of use"
+    ],
+    [
+      "MICROSOFT",
+      "RECEIVED_CRITICISM_FOR",
+      "problems with robustness"
+    ],
+    [
+      "MICROSOFT",
+      "RECEIVED_CRITICISM_FOR",
+      "problems with security"
+    ],
+    [
+      "MICROSOFT",
+      "CRITICIZED_FOR",
+      "role in providing services to Israel during the Gaza war"
+    ],
+    [
+      "BILL GATES",
+      "FOUNDED",
+      "TRAF-O-DATA"
+    ],
+    [
+      "PAUL ALLEN",
+      "FOUNDED",
+      "TRAF-O-DATA"
+    ],
+    [
+      "TRAFO-DATA",
+      "SOLD",
+      "RUDIMENTARY COMPUTER"
+    ],
+    [
+      "TRAFO-DATA",
+      "TRACKS",
+      "AUTOMOBILE TRAFFIC DATA"
+    ],
+    [
+      "TRAFO-DATA",
+      "ANALYZES",
+      "AUTOMOBILE TRAFFIC DATA"
+    ],
+    [
+      "TRAFO-DATA",
+      "FOUNDED_IN",
+      "1972"
+    ],
+    [
+      "Nvidia Corporation",
+      "HEADQUARTERED_IN",
+      "Santa Clara, California"
+    ],
+    [
+      "Nvidia Corporation",
+      "FOUNDED_IN",
+      "1993"
+    ],
+    [
+      "Nvidia Corporation",
+      "FOUNDED_BY",
+      "Jensen Huang"
+    ],
+    [
+      "Nvidia Corporation",
+      "FOUNDED_BY",
+      "Chris Malachowsky"
+    ],
+    [
+      "Nvidia Corporation",
+      "FOUNDED_BY",
+      "Curtis Priem"
+    ],
+    [
+      "Nvidia Corporation",
+      "DEVELOPS",
+      "graphics processing units (GPUs)"
+    ],
+    [
+      "Nvidia Corporation",
+      "DEVELOPS",
+      "systems on chips (SoCs)"
+    ],
+    [
+      "Nvidia Corporation",
+      "DEVELOPS",
+      "application programming interfaces (APIs)"
+    ],
+    [
+      "Nvidia Corporation",
+      "IS_DESCRIBED_AS",
+      "Big Tech company"
+    ],
+    [
+      "Nvidia",
+      "FOCUSED_ON",
+      "GPUs for video games"
+    ],
+    [
+      "Nvidia",
+      "BROADENED_USE_INTO",
+      "artificial intelligence (AI)"
+    ],
+    [
+      "Nvidia",
+      "BROADENED_USE_INTO",
+      "professional visualization"
+    ],
+    [
+      "Nvidia",
+      "BROADENED_USE_INTO",
+      "supercomputing"
+    ],
+    [
+      "Nvidia",
+      "INCLUDES_PRODUCT_LINE",
+      "GeForce GPUs for gaming"
+    ],
+    [
+      "Nvidia",
+      "INCLUDES_PRODUCT_LINE",
+      "professional GPUs for edge computing"
+    ],
+    [
+      "Nvidia",
+      "INCLUDES_PRODUCT_LINE",
+      "professional GPUs for scientific research"
+    ],
+    [
+      "Nvidia",
+      "INCLUDES_PRODUCT_LINE",
+      "professional GPUs for industrial applications"
+    ],
+    [
+      "Nvidia",
+      "HELD_SHARE",
+      "92% share of the discrete desktop and laptop GPU market as of 2025"
+    ],
+    [
+      "Nvidia",
+      "INVESTED_IN",
+      "CUDA"
+    ],
+    [
+      "Nvidia",
+      "CONTROLS_MARKET_SHARE",
+      "80% of GPUs for AI models as of 2025"
+    ],
+    [
+      "Nvidia",
+      "PROVIDES_CHIPS_FOR",
+      "75% of the world's TOP500 supercomputers"
+    ],
+    [
+      "Nvidia",
+      "EXPANDED_INTO",
+      "gaming hardware and services"
+    ],
+    [
+      "Nvidia",
+      "HAS_PRODUCT",
+      "Shield Portable"
+    ],
+    [
+      "Nvidia",
+      "HAS_PRODUCT",
+      "Shield Tablet"
+    ],
+    [
+      "Nvidia",
+      "HAS_PRODUCT",
+      "Shield TV"
+    ],
+    [
+      "Nvidia",
+      "OPERATES",
+      "GeForce Now cloud gaming service"
+    ],
+    [
+      "Nvidia",
+      "DEVELOPED",
+      "Tegra line of mobile processors"
+    ],
+    [
+      "Tegra line of mobile processors",
+      "USED_IN",
+      "smartphones, tablets, and automotive infotainment systems"
+    ],
+    [
+      "Nvidia",
+      "REACHED_VALUATION",
+      "US$1 trillion (2023)"
+    ],
+    [
+      "Nvidia",
+      "SURPASSED_MARKET_CAPITALIZATION",
+      "US$4 trillion (2025)"
+    ],
+    [
+      "Nvidia",
+      "SURPASSED_MARKET_CAPITALIZATION",
+      "US$5 trillion (2025)"
+    ],
+    [
+      "Nvidia",
+      "SELECTED_AS",
+      "\"Magnificent Seven\""
+    ],
+    [
+      "\"Magnificent Seven\"",
+      "INCLUDES",
+      "Nvidia"
+    ],
+    [
+      "Nvidia",
+      "FOUNDED_ON",
+      "April 5, 1993"
+    ],
+    [
+      "Nvidia",
+      "FOUNDED_BY",
+      "Jensen Huang"
+    ],
+    [
+      "Nvidia",
+      "FOUNDED_BY",
+      "Chris Malachowsky"
+    ],
+    [
+      "Nvidia",
+      "FOUNDED_BY",
+      "Curtis Priem"
+    ],
+    [
+      "Jensen Huang",
+      "IS_A",
+      "Taiwanese-American electrical engineer"
+    ],
+    [
+      "Jensen Huang",
+      "WAS_DIRECTOR_OF",
+      "CoreWare at LSI Logic"
+    ],
+    [
+      "Jensen Huang",
+      "WAS_DESIGNER_AT",
+      "AMD"
+    ],
+    [
+      "Chris Malachowsky",
+      "IS_A",
+      "engineer"
+    ],
+    [
+      "Curtis Priem",
+      "IS_A",
+      "senior staff engineer"
+    ],
+    [
+      "Curtis Priem",
+      "WAS_DESIGNER_AT",
+      "IBM"
+    ],
+    [
+      "Tesla",
+      "INCORPORATED_IN",
+      "United States"
+    ],
+    [
+      "Tesla",
+      "HEADQUARTERED_IN",
+      "Austin, Texas"
+    ],
+    [
+      "Tesla",
+      "DESIGNS",
+      "battery electric vehicles"
+    ],
+    [
+      "Tesla",
+      "MANUFACTURES",
+      "stationary battery energy storage devices"
+    ],
+    [
+      "Tesla",
+      "SELLS",
+      "solar panels"
+    ],
+    [
+      "Tesla",
+      "SELLS",
+      "solar shingles"
+    ],
+    [
+      "Tesla",
+      "OFFERS",
+      "related products and services"
+    ],
+    [
+      "TESLA MOTORS",
+      "INCORPORATED_IN",
+      "July 2003"
+    ],
+    [
+      "MARTIN EBERHARD",
+      "FOUNDED",
+      "TESLA MOTORS"
+    ],
+    [
+      "MARC TARPENNING",
+      "FOUNDED",
+      "TESLA MOTORS"
+    ],
+    [
+      "NIKOLA TESLA",
+      "TRIBUTE_OF",
+      "TESLA MOTORS"
+    ],
+    [
+      "ELON MUSK",
+      "LED",
+      "TESLA'S FIRST FUNDING ROUND"
+    ],
+    [
+      "ELON MUSK",
+      "BECAME",
+      "CHAIRMAN OF TESLA"
+    ],
+    [
+      "ELON MUSK",
+      "IS_CEO_OF",
+      "TESLA"
+    ],
+    [
+      "ROADSTER",
+      "BEGAN_PRODUCTION",
+      "2008"
+    ],
+    [
+      "MODEL S",
+      "BEGAN_PRODUCTION",
+      "2012"
+    ],
+    [
+      "MODEL X",
+      "BEGAN_PRODUCTION",
+      "2015"
+    ],
+    [
+      "TESLA",
+      "IS_ONE_OF",
+      "world's most valuable companies"
+    ],
+    [
+      "TESLA",
+      "BECAME",
+      "world's most valuable automaker"
+    ],
+    [
+      "TESLA",
+      "WAS",
+      "US$1 trillion company"
+    ],
+    [
+      "TESLA",
+      "RANKED",
+      "69th in the Forbes Global 2000 in 2023"
+    ],
+    [
+      "TESLA",
+      "LED",
+      "battery electric vehicle market in 2024"
+    ],
+    [
+      "TESLA",
+      "HAD",
+      "17.6% market share in 2024"
+    ],
+    [
+      "Tesla",
+      "MARKET_CAPITALIZATION",
+      "$1 trillion (November 2024 - February 2025)"
+    ],
+    [
+      "Tesla",
+      "MARKET_CAPITALIZATION",
+      "$1 trillion (since May 2025)"
+    ],
+    [
+      "Tesla",
+      "APPROVED_PAY_PACKAGE",
+      "$1 trillion (November 2025)"
+    ],
+    [
+      "Musk",
+      "RECEIVES_PAY_PACKAGE",
+      "$1 trillion (over 10 years)"
+    ],
+    [
+      "Tesla",
+      "LOST_STATUS",
+      "world's leading manufacturer of electric vehicles (by end of 2025)"
+    ],
+    [
+      "Tesla",
+      "HAS_LAWSUIT",
+      "allegations of multiple cases of whistleblower retaliation"
+    ],
+    [
+      "Tesla",
+      "HAS_LAWSUIT",
+      "worker rights violations"
+    ],
+    [
+      "Tesla",
+      "HAS_LAWSUIT",
+      "safety defects leading to dozens of recalls"
+    ],
+    [
+      "Tesla",
+      "LACKS",
+      "public relations department"
+    ],
+    [
+      "Musk",
+      "MADE_STATEMENTS",
+      "overpromising on the company's driving assist technology"
+    ],
+    [
+      "Musk",
+      "MADE_STATEMENTS",
+      "overpromising on product release timelines"
+    ],
+    [
+      "Meta Platforms",
+      "INC.",
+      "IS_LOCATED_IN, Menlo Park, California"
+    ],
+    [
+      "Meta Platforms",
+      "INC.",
+      "OWNS, Facebook"
+    ],
+    [
+      "Meta Platforms",
+      "INC.",
+      "OWNS, Instagram"
+    ],
+    [
+      "Meta Platforms",
+      "INC.",
+      "OWNS, WhatsApp"
+    ],
+    [
+      "Meta Platforms",
+      "INC.",
+      "OWNS, Messenger"
+    ],
+    [
+      "Meta Platforms",
+      "INC.",
+      "OWNS, Threads"
+    ],
+    [
+      "Meta Platforms",
+      "INC.",
+      "OWNS, Manus"
+    ],
+    [
+      "Meta Platforms",
+      "INC.",
+      "OPERATES, advertising network"
+    ],
+    [
+      "Meta Platforms",
+      "INC.",
+      "REVENUE_PERCENTAGE_FROM_ADVERTISING, 97.8 percent (2023)"
+    ],
+    [
+      "Meta Platforms",
+      "INC.",
+      "IS_PART_OF, Big Tech"
+    ],
+    [
+      "TheFacebook",
+      "INC.",
+      "FOUNDED, 2004"
+    ],
+    [
+      "Facebook",
+      "INC.",
+      "RENAMED_TO, Meta Platforms, Inc. in 2021"
+    ],
+    [
+      "Meta Platforms",
+      "INC.",
+      "REBRANDED_AS, metaverse"
+    ],
+    [
+      "metaverse",
+      "SPANS",
+      "virtual reality technologies"
+    ],
+    [
+      "metaverse",
+      "SPANS",
+      "augmented reality technologies"
+    ],
+    [
+      "META",
+      "RANKED",
+      "31st on the Forbes Global 2000 list of the world's largest public companies in 2023"
+    ],
+    [
+      "META",
+      "SPENDER_ON",
+      "research and development in 2022"
+    ],
+    [
+      "META",
+      "R&D_EXPENSES",
+      "US$35.3 billion in 2022"
+    ],
+    [
+      "FACEBOOK",
+      "FILED_FOR",
+      "IPO"
+    ],
+    [
+      "FACEBOOK",
+      "SEEKS_TO_RAISE",
+      "$5 billion (2012)"
+    ],
+    [
+      "FACEBOOK",
+      "HAS_MONTHLY_ACTIVE_USERS",
+      "845 million"
+    ],
+    [
+      "FACEBOOK",
+      "ACCRUES_LIKES_AND_COMMENTS_DAILY",
+      "2.7 billion"
+    ],
+    [
+      "MARK_ZUCKERBERG",
+      "RETAINS_SHARES",
+      "22%"
+    ],
+    [
+      "MARK_ZUCKERBERG",
+      "RETAINS_VOTING_POWER",
+      "57%"
+    ],
+    [
+      "FACEBOOK",
+      "IPO_DATE",
+      "January 1, 2012"
+    ],
+    [
+      "FACEBOOK",
+      "VALUED_AT",
+      "$104 billion"
+    ],
+    [
+      "FACEBOOK",
+      "IPO_RAISED",
+      "$16 billion"
+    ],
+    [
+      "FACEBOOK",
+      "SOLD_SHARES",
+      "25% more than originally planned"
+    ],
+    [
+      "FACEBOOK",
+      "IS_LARGEST_IPO",
+      "2012"
+    ],
+    [
+      "ZUCKERBERG",
+      "STOCK_WORTH",
+      "$19 billion"
+    ],
+    [
+      "FACEBOOK",
+      "SURPASSED",
+      "AMAZON"
+    ],
+    [
+      "FACEBOOK",
+      "SURPASSED",
+      "MCDONALD'S"
+    ],
+    [
+      "FACEBOOK",
+      "SURPASSED",
+      "DISNEY"
+    ],
+    [
+      "FACEBOOK",
+      "SURPASSED",
+      "KRAFT FOODS"
+    ],
+    [
+      "JIMMY LEE",
+      "DESCRIBED",
+      "FACEBOOK as \"the next great blue-chip\""
+    ],
+    [
+      "Amazon.com",
+      "INC.",
+      "FOUNDED_BY, Jeff Bezos"
+    ],
+    [
+      "Amazon.com",
+      "INC.",
+      "FOUNDED, 1994"
+    ],
+    [
+      "Amazon.com",
+      "INC.",
+      "LOCATED_IN, Bellevue, Washington"
+    ],
+    [
+      "Amazon.com",
+      "INC.",
+      "ENGAGED_IN, e-commerce"
+    ],
+    [
+      "Amazon.com",
+      "INC.",
+      "ENGAGED_IN, cloud computing"
+    ],
+    [
+      "Amazon.com",
+      "INC.",
+      "ENGAGED_IN, online advertising"
+    ],
+    [
+      "Amazon.com",
+      "INC.",
+      "ENGAGED_IN, digital streaming"
+    ],
+    [
+      "Amazon.com",
+      "INC.",
+      "ENGAGED_IN, artificial intelligence"
+    ],
+    [
+      "Amazon.com",
+      "INC.",
+      "STARTED_AS, online marketplace for books"
+    ],
+    [
+      "Amazon.com",
+      "INC.",
+      "REFERRED_TO_AS, \"The Everything Store\""
+    ],
+    [
+      "Amazon",
+      "IS_KNOWN_AS",
+      "\"world's biggest online shopping retailer and marketplace\""
+    ],
+    [
+      "Amazon",
+      "SELLS",
+      "\"books\""
+    ],
+    [
+      "Amazon",
+      "SELLS",
+      "\"electronics\""
+    ],
+    [
+      "Amazon",
+      "SELLS",
+      "\"pharmacy\""
+    ],
+    [
+      "Amazon",
+      "SELLS",
+      "\"car parts\""
+    ],
+    [
+      "Amazon",
+      "SELLS",
+      "\"video games\""
+    ],
+    [
+      "Amazon",
+      "SELLS",
+      "\"dining\""
+    ],
+    [
+      "Amazon",
+      "SELLS",
+      "\"jewelry\""
+    ],
+    [
+      "Amazon",
+      "SELLS",
+      "\"food\""
+    ],
+    [
+      "Amazon",
+      "SELLS",
+      "\"music\""
+    ],
+    [
+      "Amazon",
+      "SELLS",
+      "\"sports equipment\""
+    ],
+    [
+      "Amazon",
+      "HAS_SUBSIDIARY",
+      "Amazon Web Services"
+    ],
+    [
+      "Amazon",
+      "HAS_SUBSIDIARY",
+      "Zoox"
+    ],
+    [
+      "Amazon",
+      "HAS_SUBSIDIARY",
+      "Kuiper Systems"
+    ],
+    [
+      "Amazon",
+      "HAS_SUBSIDIARY",
+      "Amazon Lab126"
+    ],
+    [
+      "Amazon",
+      "ACQUIRED",
+      "Whole Foods Market"
+    ],
+    [
+      "Whole Foods Market",
+      "ACQUIRED_IN",
+      "August 2017"
+    ],
+    [
+      "Whole Foods Market",
+      "ACQUIRED_FOR",
+      "US$13.4 billion"
+    ],
+    [
+      "Amazon",
+      "ACQUIRED",
+      "Metro-Goldwyn-Mayer"
+    ],
+    [
+      "Metro-Goldwyn-Mayer",
+      "ACQUIRED_IN",
+      "March 2022"
+    ],
+    [
+      "Amazon",
+      "PRODUCES",
+      "Kindle e-readers"
+    ],
+    [
+      "Amazon",
+      "IS_LARGEST_ONLINE_RETAILER",
+      "2023"
+    ],
+    [
+      "Amazon",
+      "IS_SMART_SPEAKER_PROVIDER",
+      "2023"
+    ],
+    [
+      "Amazon",
+      "PROVIDES_CLOUD_COMPUTING_SERVICE",
+      "AWS"
+    ],
+    [
+      "Amazon",
+      "PROVIDES_LIVE_STREAMING_SERVICE",
+      "Twitch"
+    ],
+    [
+      "Amazon",
+      "HAS_SUBSCRIBERS",
+      "200 million"
+    ],
+    [
+      "Amazon",
+      "IS_SECOND_LARGEST_PRIVATE_EMPLOYER",
+      "United States"
+    ],
+    [
+      "Amazon",
+      "IS_SECOND_LARGEST_COMPANY_BY_REVENUE",
+      "2024"
+    ],
+    [
+      "Amazon",
+      "IS_12TH_MOST_VISITED_WEBSITE",
+      "2024"
+    ],
+    [
+      "Amazon",
+      "HAS_TRAFFIC_FROM",
+      "84% of United States"
+    ],
+    [
+      "Amazon Prime",
+      "HAS_SUBSCRIBERS",
+      "200 million"
+    ],
+    [
+      "Amazon",
+      "FOUNDED",
+      "\"Cadabra\""
+    ],
+    [
+      "Cadabra",
+      "FOUNDED_BY",
+      "Jeff Bezos"
+    ],
+    [
+      "Amazon",
+      "FOUNDED_ON",
+      "July 5, 1994"
+    ],
+    [
+      "Jeff Bezos",
+      "RELOCATED_TO",
+      "Bellevue, Washington"
+    ],
+    [
+      "Bellevue",
+      "NEAR",
+      "Seattle"
+    ],
+    [
+      "Jeff Bezos",
+      "CHOSE",
+      "Seattle area"
+    ],
+    [
+      "Seattle area",
+      "HAS_ABUNDANCE_OF",
+      "technical talent"
+    ],
+    [
+      "technical talent",
+      "FROM",
+      "Microsoft"
+    ],
+    [
+      "technical talent",
+      "FROM",
+      "University of Washington"
+    ],
+    [
+      "Amazon",
+      "OPERATES_AS",
+      "online bookstore"
+    ],
+    [
+      "Apple Inc.",
+      "FOUNDED_BY",
+      "Steve Jobs"
+    ],
+    [
+      "Apple Inc.",
+      "FOUNDED_BY",
+      "Steve Wozniak"
+    ],
+    [
+      "Apple Inc.",
+      "FOUNDED_BY",
+      "Ronald Wayne"
+    ],
+    [
+      "Apple Inc.",
+      "FOUNDED",
+      "1976"
+    ],
+    [
+      "Apple Inc.",
+      "INCORPORATED",
+      "1977"
+    ],
+    [
+      "Apple Inc.",
+      "RENAMED_TO",
+      "\"Apple Inc.\" in 2007"
+    ],
+    [
+      "Apple Inc.",
+      "HEADQUARTERED_IN",
+      "Cupertino, California"
+    ],
+    [
+      "Apple Inc.",
+      "LOCATED_IN",
+      "Silicon Valley"
+    ],
+    [
+      "Apple Inc.",
+      "KNOWN_FOR",
+      "consumer electronics"
+    ],
+    [
+      "Apple Inc.",
+      "KNOWN_FOR",
+      "software and online services"
+    ],
+    [
+      "Apple",
+      "FOUNDED_TO_MARKET",
+      "Wozniak's Apple I personal computer"
+    ],
+    [
+      "Apple II",
+      "IS_SUCCESSOR_OF",
+      "Apple I"
+    ],
+    [
+      "Apple",
+      "INTRODUCED",
+      "Lisa in 1983"
+    ],
+    [
+      "Apple",
+      "INTRODUCED",
+      "Macintosh in 1984"
+    ],
+    [
+      "Jobs",
+      "LEFT_COMPANY",
+      "Apple in 1985"
+    ],
+    [
+      "John Sculley",
+      "IS_CEO_OF",
+      "Apple for over a decade"
+    ],
+    [
+      "Apple",
+      "ACQUIRED",
+      "NeXT"
+    ],
+    [
+      "Jobs",
+      "RETURNED_TO",
+      "Apple after acquisition of NeXT"
+    ],
+    [
+      "Tim Cook",
+      "IS_CEO_OF",
+      "Apple after Jobs"
+    ],
+    [
+      "John Ternus",
+      "WILL_SUCCEED",
+      "Tim Cook in 2026"
+    ],
+    [
+      "APPLE",
+      "HAS_PRODUCT",
+      "iPHONE"
+    ],
+    [
+      "APPLE",
+      "HAS_PRODUCT",
+      "iPAD"
+    ],
+    [
+      "APPLE",
+      "HAS_PRODUCT",
+      "MAC"
+    ],
+    [
+      "APPLE",
+      "HAS_PRODUCT",
+      "APPLE_WATCH"
+    ],
+    [
+      "APPLE",
+      "HAS_PRODUCT",
+      "AIRPODS"
+    ],
+    [
+      "APPLE",
+      "HAS_OPERATING_SYSTEM",
+      "iOS"
+    ],
+    [
+      "APPLE",
+      "HAS_OPERATING_SYSTEM",
+      "iPadOS"
+    ],
+    [
+      "APPLE",
+      "HAS_OPERATING_SYSTEM",
+      "macOS"
+    ],
+    [
+      "APPLE",
+      "BECAME_FIRST_COMPANY_VALUED_OVER",
+      "$1 trillion (2018)"
+    ],
+    [
+      "APPLE",
+      "VALUED_AT",
+      "$4 trillion (October 2025)"
+    ],
+    [
+      "APPLE",
+      "RECEIVED_CRITICISM",
+      "CONTRACTORS' LABOR CONDITIONS"
+    ],
+    [
+      "APPLE",
+      "RECEIVED_CRITICISM",
+      "TRADE UNIONS"
+    ],
+    [
+      "APPLE",
+      "RECEIVED_CRITICISM",
+      "ENVIRONMENTAL PRACTICES"
+    ],
+    [
+      "APPLE",
+      "RECEIVED_CRITICISM",
+      "CORPORATE ETHICS"
+    ],
+    [
+      "APPLE",
+      "RECEIVED_CRITICISM",
+      "ANTI-COMPETITIVE TACTICS"
+    ],
+    [
+      "APPLE",
+      "RECEIVED_CRITICISM",
+      "MATERIALS SOURCING"
+    ],
+    [
+      "APPLE",
+      "ACQUIRED",
+      "SMALLER BUSINESSES"
+    ],
+    [
+      "APPLE",
+      "HAS_LARGE_FOLLOWING",
+      "TRUE"
+    ],
+    [
+      "APPLE",
+      "ENJOYS_HIGH_LEVEL_OF_CUSTOMER_LOYALTY",
+      "TRUE"
+    ],
+    [
+      "APPLE",
+      "RANKED_AS_MOST_VALUABLE_BRAND",
+      "LATE 2000s"
+    ],
+    [
+      "Apple Computer Company",
+      "FOUNDED_ON",
+      "April 1, 1976"
+    ],
+    [
+      "Apple Computer Company",
+      "FOUNDED_BY",
+      "Steve Jobs"
+    ],
+    [
+      "Apple Computer Company",
+      "FOUNDED_BY",
+      "Steve Wozniak"
+    ],
+    [
+      "Apple Computer Company",
+      "FOUNDED_BY",
+      "Ronald Wayne"
+    ],
+    [
+      "Apple Computer Company",
+      "FIRST_PRODUCT",
+      "Apple I"
+    ],
+    [
+      "Apple I",
+      "DESIGNED_BY",
+      "Steve Wozniak"
+    ],
+    [
+      "Steve Jobs",
+      "SOLD",
+      "Volkswagen Bus"
+    ],
+    [
+      "Steve Wozniak",
+      "SOLD",
+      "HP-65 calculator"
+    ],
+    [
+      "Steve Jobs",
+      "EARNED",
+      "$1,300 (equivalent to $7,400 in 2025)"
+    ],
+    [
+      "Apple I",
+      "PRICED_AT",
+      "$666.66 (equivalent to $3,800 in 2025)"
+    ],
+    [
+      "International Business Machines Corporation",
+      "DOING_BUSINESS_AS",
+      "IBM"
+    ],
+    [
+      "IBM",
+      "IS_HEADQUARTERED_IN",
+      "Armonk, New York"
+    ],
+    [
+      "IBM",
+      "IS_PRESENT_IN",
+      "over 175 countries"
+    ],
+    [
+      "IBM",
+      "IS_PUBLICLY_TRADED",
+      "true"
+    ],
+    [
+      "IBM",
+      "IS_ONE_OF",
+      "30 companies in the Dow Jones Industrial Average"
+    ],
+    [
+      "IBM",
+      "IS_LARGEST_INDUSTRIAL_RESEARCH_ORGANIZATION",
+      "world"
+    ],
+    [
+      "IBM",
+      "HELD_RECORD_FOR_MOST_ANNUAL_U.S._PATENTS",
+      "29 consecutive years from 1993 to 2021"
+    ],
+    [
+      "IBM",
+      "GENERATED_PATENTS",
+      "most annual U.S. patents"
+    ],
+    [
+      "IBM",
+      "IS_NICKNAMED",
+      "Big Blue"
+    ],
+    [
+      "IBM",
+      "FOUNDED",
+      "1911"
+    ],
+    [
+      "IBM",
+      "RENAMED_TO",
+      "\"International Business Machines\""
+    ],
+    [
+      "IBM",
+      "BECAME_LEADING_MANUFACTURER_OF",
+      "\"punch-card tabulating systems\""
+    ],
+    [
+      "IBM",
+      "PRODUCED",
+      "\"80 percent of computers in the U.S.\""
+    ],
+    [
+      "IBM",
+      "PRODUCED",
+      "\"70 percent of computers worldwide\""
+    ],
+    [
+      "System/360",
+      "IS_PRODUCT_OF",
+      "IBM"
+    ],
+    [
+      "System/360",
+      "IS_DOMINANT_COMPUTING_PLATFORM",
+      "\"1960s and 1970s\""
+    ],
+    [
+      "System/360",
+      "COVERS_APPLICATIONS",
+      "\"complete range of applications from small to large\""
+    ],
+    [
+      "IBM",
+      "IS_CEO_OF",
+      "\"business and scientific computing\""
+    ],
+    [
+      "IBM",
+      "WAS_FOUNDED_AS",
+      "\"Computing-Tabulating-Recording Company\""
+    ],
+    [
+      "IBM",
+      "DEBUTED_IN",
+      "microcomputer market in 1981"
+    ],
+    [
+      "IBM",
+      "INTRODUCED",
+      "IBM Personal Computer"
+    ],
+    [
+      "IBM",
+      "FOUND_SUCCESS_IN",
+      "portable space with ThinkPad"
+    ],
+    [
+      "IBM",
+      "SOLD_MICROCOMPUTER_DIVISION_TO",
+      "Lenovo in 2005"
+    ],
+    [
+      "IBM",
+      "CONCENTRATED_ON",
+      "computer services since 1990s"
+    ],
+    [
+      "IBM",
+      "CONCENTRATED_ON",
+      "software since 1990s"
+    ],
+    [
+      "IBM",
+      "CONCENTRATED_ON",
+      "supercomputers since 1990s"
+    ],
+    [
+      "IBM",
+      "CONCENTRATED_ON",
+      "scientific research since 1990s"
+    ],
+    [
+      "IBM",
+      "DEVELOPS",
+      "mainframes"
+    ],
+    [
+      "IBM supercomputers",
+      "RANKED_AMONG",
+      "most powerful in the world in the 21st century"
+    ],
+    [
+      "IBM",
+      "IS_ONE_OF",
+      "world's oldest and largest technology companies"
+    ],
+    [
+      "IBM",
+      "RESPONSIBLE_FOR",
+      "Automated Teller Machine (ATM)"
+    ],
+    [
+      "IBM",
+      "RESPONSIBLE_FOR",
+      "Dynamic Random-Access Memory (DRAM)"
+    ],
+    [
+      "IBM",
+      "RESPONSIBLE_FOR",
+      "floppy disk"
+    ],
+    [
+      "IBM",
+      "RESPONSIBLE_FOR",
+      "Generalized Markup Language"
+    ],
+    [
+      "IBM",
+      "RESPONSIBLE_FOR",
+      "hard disk drive"
+    ],
+    [
+      "IBM",
+      "RESPONSIBLE_FOR",
+      "magnetic stripe card"
+    ],
+    [
+      "IBM",
+      "RESPONSIBLE_FOR",
+      "relational database"
+    ],
+    [
+      "IBM",
+      "RESPONSIBLE_FOR",
+      "SQL programming language"
+    ],
+    [
+      "IBM",
+      "RESPONSIBLE_FOR",
+      "Universal Product Code (UPC) barcode"
+    ],
+    [
+      "IBM",
+      "ORIGINATED_WITH",
+      "technological innovations"
+    ],
+    [
+      "Julius E. Pitrap",
+      "PATENTED",
+      "computing scale"
+    ],
+    [
+      "computing scale",
+      "PATENTED_IN",
+      "1885"
+    ],
+    [
+      "Alexander Dey",
+      "INVENTED",
+      "dial recorder"
+    ],
+    [
+      "dial recorder",
+      "INVENTED_IN",
+      "1888"
+    ],
+    [
+      "Herman Hollerith",
+      "PATENTED",
+      "Electric Tabulating Machine"
+    ],
+    [
+      "Electric Tabulating Machine",
+      "PATENTED_IN",
+      "1889"
+    ],
+    [
+      "Willard Bundy",
+      "INVENTED",
+      "time clock"
+    ],
+    [
+      "time clock",
+      "INVENTED_IN",
+      "1889"
+    ],
+    [
+      "Charles Ranlett Flint",
+      "FORMED",
+      "Computing-Tabulating-Recording Company"
+    ],
+    [
+      "DeepMind Technologies Limited",
+      "FOUNDED",
+      "UK in 2010"
+    ],
+    [
+      "DeepMind Technologies Limited",
+      "ACQUIRED",
+      "Google in 2014"
+    ],
+    [
+      "DeepMind Technologies Limited",
+      "MERGED_WITH",
+      "Google AI's Google Brain division in April 2023"
+    ],
+    [
+      "DeepMind Technologies Limited",
+      "HEADQUARTERED_IN",
+      "London"
+    ],
+    [
+      "DeepMind Technologies Limited",
+      "IS_A_SUBSIDIARY_OF",
+      "Alphabet Inc."
+    ],
+    [
+      "DeepMind Technologies Limited",
+      "HAS_RESEARCH_CENTRES_IN",
+      "United States"
+    ],
+    [
+      "DeepMind Technologies Limited",
+      "HAS_RESEARCH_CENTRES_IN",
+      "Canada"
+    ],
+    [
+      "DeepMind Technologies Limited",
+      "HAS_RESEARCH_CENTRES_IN",
+      "France"
+    ],
+    [
+      "DeepMind Technologies Limited",
+      "HAS_RESEARCH_CENTRES_IN",
+      "Germany"
+    ],
+    [
+      "DeepMind Technologies Limited",
+      "HAS_RESEARCH_CENTRES_IN",
+      "Switzerland"
+    ],
+    [
+      "DeepMind",
+      "INTRODUCED",
+      "neural Turing machines"
+    ],
+    [
+      "DeepMind",
+      "CREATED",
+      "neural network models"
+    ],
+    [
+      "DeepMind",
+      "MADE_HEADLINES",
+      "AlphaGo"
+    ],
+    [
+      "AlphaGo",
+      "BEAT",
+      "Lee Sedol"
+    ],
+    [
+      "AlphaZero",
+      "BEAT",
+      "powerful programs"
+    ],
+    [
+      "DeepMind",
+      "TRAINED",
+      "MuZero"
+    ],
+    [
+      "DeepMind",
+      "TRAINED",
+      "AlphaStar"
+    ],
+    [
+      "DeepMind",
+      "TRAINED",
+      "AlphaGeometry"
+    ],
+    [
+      "DeepMind",
+      "TRAINED",
+      "AlphaEvolve"
+    ],
+    [
+      "DeepMind",
+      "TRAINED",
+      "AlphaDev"
+    ],
+    [
+      "DeepMind",
+      "ACHIEVED",
+      "AlphaFold"
+    ],
+    [
+      "AlphaFold",
+      "MADE_ADVANCES_IN",
+      "protein folding"
+    ],
+    [
+      "AlphaFold",
+      "ACHIEVED_STATE_OF_THE_ART",
+      "benchmark tests"
+    ],
+    [
+      "DeepMind",
+      "RELEASED",
+      "AlphaFold database"
+    ],
+    [
+      "AlphaFold database",
+      "CONTAINS",
+      "200 million predicted protein structures"
+    ],
+    [
+      "200 million predicted protein structures",
+      "REPRESENTS",
+      "virtually all known proteins"
+    ],
+    [
+      "DeepMind",
+      "ANNOUNCED",
+      "July 2022"
+    ],
+    [
+      "AlphaFold",
+      "PREDICTS",
+      "protein folding"
+    ],
+    [
+      "DeepMind",
+      "MADE_ADVANCES_IN",
+      "2020"
+    ],
+    [
+      "AlphaFold",
+      "IS_A_PRODUCT_OF",
+      "DeepMind"
+    ],
+    [
+      "GOOGLE DEEPMIND",
+      "RESPONSIBLE_FOR",
+      "GEMINI"
+    ],
+    [
+      "GOOGLE DEEPMIND",
+      "RESPONSIBLE_FOR",
+      "IMAGEN"
+    ],
+    [
+      "GOOGLE DEEPMIND",
+      "RESPONSIBLE_FOR",
+      "VEO"
+    ],
+    [
+      "GOOGLE DEEPMIND",
+      "RESPONSIBLE_FOR",
+      "LYRIA"
+    ],
+    [
+      "START-UP",
+      "FOUNDED_BY",
+      "DEMIS HASSABIS"
+    ],
+    [
+      "START-UP",
+      "FOUNDED_BY",
+      "SHANE LEGG"
+    ],
+    [
+      "START-UP",
+      "FOUNDED_BY",
+      "MUSTAFA SULEYMAN"
+    ],
+    [
+      "START-UP",
+      "FOUNDED",
+      "NOVEMBER 2010"
+    ],
+    [
+      "DEMIS HASSABIS",
+      "MET",
+      "SHANE LEGG"
+    ],
+    [
+      "SHANE LEGG",
+      "MET",
+      "DEMIS HASSABIS"
+    ],
+    [
+      "DEMIS HASSABIS",
+      "MET_AT",
+      "GATSBY COMPUTATIONAL NEUROSCIENCE UNIT"
+    ],
+    [
+      "SHANE LEGG",
+      "MET_AT",
+      "GATSBY COMPUTATIONAL NEUROSCIENCE UNIT"
+    ],
+    [
+      "DEMIS HASSABIS",
+      "STUDIED_AT",
+      "UNIVERSITY COLLEGE LONDON"
+    ],
+    [
+      "SHANE LEGG",
+      "STUDIED_AT",
+      "UNIVERSITY COLLEGE LONDON"
+    ]
+  ],
+  "stats": {
+    "num_documents_processed": 50,
+    "num_articles": 97,
+    "num_triples": 476
+  }
+}

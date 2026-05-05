@@ -1,0 +1,23 @@
+# GraphRAG dependencies
+networkx
+matplotlib
+pandas
+openai
+
+# Graph databases (optional - Neo4j requires separate installation)
+# neo4j
+
+# LangChain
+langchain
+langchain-openai
+
+# Flat RAG (vector search)
+chromadb
+faiss-cpu
+
+# Jupyter
+jupyter
+ipykernel
+
+# Utils
+tqdm
